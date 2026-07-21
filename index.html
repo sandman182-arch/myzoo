@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wild Safari Zoo</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eef7ea;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#2e7d32,#4caf50);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+nav{
+    background:#1b5e20;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffeb3b;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    color:#2e7d32;
+    font-size:2.5rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.6;
+}
+
+.animals{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+    padding:50px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+.card p{
+    line-height:1.6;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:30px;
+}
+
+@media(max-width:700px){
+    header h1{
+        font-size:2.2rem;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .animals{
+        padding:20px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🦁 Wild Safari Zoo</h1>
+    <p>Explore Amazing Animals From Around the World</p>
+</header>
+
+<nav>
+    <a href="#animals">Animals</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="about">
+    <h2>Welcome to the Zoo</h2>
+    <p>
+        Meet incredible wildlife, learn fascinating facts,
+        and discover some of nature's most amazing creatures.
+    </p>
+</section>
+
+<section class="animals" id="animals">
+
+    <div class="card">
+        <img src="images/lion.jpg" alt="Lion">
+        <div class="card-content">
+            <h3>🦁 Lion</h3>
+            <p>
+                The lion is known as the King of the Jungle.
+                Lions live in groups called prides and are among
+                Africa's top predators.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/shark.jpg" alt="Shark">
+        <div class="card-content">
+            <h3>🦈 Shark</h3>
+            <p>
+                Sharks have existed for over 400 million years.
+                Their powerful senses make them some of the ocean's
+                most effective hunters.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="images/tarantula.jpg" alt="Tarantula">
+        <div class="card-content">
+            <h3>🕷️ Tarantula</h3>
+            <p>
+                Tarantulas are large, hairy spiders found in many
+                warm regions of the world. Most species are harmless
+                to humans and are fascinating nocturnal hunters.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+<footer id="contact">
+    <h2>Wild Safari Zoo</h2>
+    <p>📍 123 Safari Road</p>
+    <p>📧 info@wildsafarizoo.com</p>
+    <p>☎ +1 (555) 123-4567</p>
+    <br>
+    <p>&copy; 2026 Wild Safari Zoo. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
